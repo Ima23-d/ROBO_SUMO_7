@@ -188,7 +188,7 @@ void comportamentoNovo() {
 
   // ---- Ataque direto ----
   if (d > 0 && d <= alvo_perto) {
-    Serial.println("🔥 ATAQUE TOTAL!");
+    Serial.println("ATAQUE TOTAL!");
     andarFrente(vel_total);
     return;
   }
@@ -201,7 +201,7 @@ void comportamentoNovo() {
   }
 
   // ---- Busca nova (varredura 60°) ----
-  Serial.println("🔍 Varredura setorizada...");
+  Serial.println("Varredura setorizada...");
   buscaInimigo();
 }
 
