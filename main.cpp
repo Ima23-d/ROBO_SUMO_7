@@ -1,6 +1,5 @@
 // ===========================================
-// Robô Sumo — Versão Reescrita com Nova Lógica
-// Estratégia: Varredura Setorizada + Ajuste Suave
+// Robô Sumo 
 // ===========================================
 
 // ---- Pinos dos motores ----
